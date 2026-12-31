@@ -1,5 +1,7 @@
 # Li Ze / 李泽
 
+> Personal academic website of Li Ze — probability, statistics and optimal transport. Live site: https://lize66666.github.io/
+
 Bilingual personal website for https://lize66666.github.io/.
 
 ## Preview
